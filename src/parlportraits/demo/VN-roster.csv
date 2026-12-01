@@ -1,0 +1,3 @@
+politician_id,country,chamber,legislature,term_start,term_end,name_original,name_romanized,party,constituency,gender,birth_year,profile_url,source_accessed
+DEMO-VN-001,VN,National Assembly,Demo legislature,,,Nhân vật mẫu A,,,,,,https://example.org/demo/vn-001,
+DEMO-VN-002,VN,National Assembly,Demo legislature,,,Nhân vật mẫu B,,,,,,https://example.org/demo/vn-002,

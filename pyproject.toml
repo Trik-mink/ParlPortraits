@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parlportraits"
+version = "0.1.0.dev0"
+description = "Download versioned parliamentary rosters and portrait archives for research."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Trik-mink/ParlPortraits"
+Releases = "https://github.com/Trik-mink/ParlPortraits/releases"
+
+[project.scripts]
+parlportraits = "parlportraits.__main__:main"
+
+[tool.setuptools.package-data]
+parlportraits = ["demo/*.csv", "demo/*.json"]

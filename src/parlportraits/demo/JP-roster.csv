@@ -1,0 +1,2 @@
+politician_id,country,chamber,legislature,term_start,term_end,name_original,name_romanized,party,constituency,gender,birth_year,profile_url,source_accessed
+DEMO-JP-001,JP,House of Representatives,Demo legislature,,,架空の人物A,,,,,,https://example.org/demo/jp-001,

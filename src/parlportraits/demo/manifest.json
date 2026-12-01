@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "dataset_version": "demo",
+  "countries": {
+    "JP": {
+      "roster": {
+        "file": "JP-roster.csv",
+        "bytes": 270,
+        "sha256": "fe9f02f8911a0551d3dacba1cf3a4905085f027861064d8e5cc387bdb81d3720"
+      },
+      "image_index": {
+        "file": "JP-image-index.csv",
+        "bytes": 197,
+        "sha256": "ecabe3e1db6cadabce4ec5b9c62359cba27bdd838d8738095f7530ab485e11ee"
+      }
+    },
+    "VN": {
+      "roster": {
+        "file": "VN-roster.csv",
+        "bytes": 376,
+        "sha256": "59438f030df1dad658239bcf69c4bfb8bbb4331889e47bd177071c9c1a08fa56"
+      },
+      "image_index": {
+        "file": "VN-image-index.csv",
+        "bytes": 197,
+        "sha256": "8c00a0b9d7c7f3a9220a5e49fb350b53d56ebca89415989a28f897d37b2392d2"
+      }
+    }
+  }
+}

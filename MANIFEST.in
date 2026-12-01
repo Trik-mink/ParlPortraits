@@ -1,0 +1,2 @@
+include tools/prepare_release.py
+recursive-include docs *.md *.html
