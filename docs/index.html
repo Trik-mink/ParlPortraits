@@ -60,9 +60,9 @@
   <main id="top" class="wrap">
     <section class="hero" aria-labelledby="page-title">
       <div>
-        <p class="status">Prototype · Fictional demo</p>
+        <p class="status">Dataset v1.0.0</p>
         <h1 id="page-title">Parliamentary rosters and portraits</h1>
-        <p>Download research data by country and release tag. The first dataset candidate pairs parliamentary rosters with portrait source links for eight countries.</p>
+        <p>Download research data by country and release tag. The first dataset release pairs parliamentary rosters with portrait source links for eight countries.</p>
         <a class="action" href="#quickstart">Try the offline demo</a>
       </div>
       <aside class="contents" aria-labelledby="files-title">
@@ -102,7 +102,7 @@ print(load_roster(paths["roster"])[0]["name_original"])</code></pre>
     </section>
     <section class="section" id="releases" aria-labelledby="releases-title">
       <h2 id="releases-title">Download a published release</h2>
-      <p>When the dataset is published, use its tag to download the roster and portrait source links. You can also download the files directly from <a href="https://github.com/Trik-mink/ParlPortraits/releases">GitHub Releases</a>.</p>
+      <p>Use the dataset tag to download the roster and portrait source links. The CSVs and all-country ZIP are also available from <a href="https://github.com/Trik-mink/ParlPortraits/releases/tag/data-v1.0.0">the dataset release</a>.</p>
       <div class="code-box">
         <div class="code-head"><span>Terminal</span><button type="button" aria-label="Copy published-release commands" data-copy="release">Copy</button></div>
         <pre id="release"><code>parlportraits download --repo Trik-mink/ParlPortraits --version data-v1.0.0 --country VN --output data</code></pre>
@@ -110,7 +110,7 @@ print(load_roster(paths["roster"])[0]["name_original"])</code></pre>
       <p>Record the dataset tag in research outputs. The roster and image index join on <code>politician_id</code> within each country.</p>
     </section>
   </main>
-  <footer><div class="wrap">ParlPortraits · A parliamentary data release prototype</div></footer>
+  <footer><div class="wrap">ParlPortraits</div></footer>
   <script>
     const copyStatus = document.getElementById("copy-status");
     document.querySelectorAll("[data-copy]").forEach((button) => {

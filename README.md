@@ -1,6 +1,6 @@
 # ParlPortraits
 
-Versioned parliamentary rosters and portrait source links for comparative research. The first dataset candidate covers 4,239 roster records across eight countries. A fictional Vietnam and Japan demo is available offline.
+Versioned parliamentary rosters and portrait source links for comparative research. The first dataset release covers 4,239 roster records across eight countries. A fictional Vietnam and Japan demo is available offline.
 
 ## Try the prototype
 
@@ -20,14 +20,14 @@ The download writes `VN-roster.csv` and `VN-image-index.csv` under `data/demo/VN
 
 ## Use a published release
 
-When the dataset is published, download a country by its two-letter code and the dataset tag.
+Download a country by its two-letter code and the dataset tag.
 
 ```bash
 parlportraits list --repo Trik-mink/ParlPortraits --version data-v1.0.0
 parlportraits download --repo Trik-mink/ParlPortraits --version data-v1.0.0 --country VN --output data
 ```
 
-The first dataset candidate includes portrait source links. Append `--images` on future releases that include an image archive. You can also download the CSVs and available ZIPs from [GitHub Releases](https://github.com/Trik-mink/ParlPortraits/releases). Record the dataset tag in your methods or citation. Package versions and dataset tags are independent.
+The first dataset release includes portrait source links. Append `--images` on future releases that include an image archive. Download the CSVs or the all-country ZIP from the [dataset release](https://github.com/Trik-mink/ParlPortraits/releases/tag/data-v1.0.0). Record the dataset tag in your methods or citation. Package versions and dataset tags are independent.
 
 ## Use from Python
 
@@ -43,7 +43,7 @@ For a published dataset, pass `version="data-v1.0.0"` and `repo="Trik-mink/ParlP
 
 ## Maintain and publish
 
-- [GitHub Pages preview](docs/index.html)
+- [Online tutorial](https://trik-mink.github.io/ParlPortraits/)
 - [Data release and PyPI publishing instructions](docs/publishing.md)
 - [Local checks](docs/publishing.md#local-checks)
 
