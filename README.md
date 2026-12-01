@@ -46,3 +46,5 @@ For a published dataset, pass `version="data-v1.0.0"` and `repo="Trik-mink/ParlP
 - [GitHub Pages preview](docs/index.html)
 - [Data release and PyPI publishing instructions](docs/publishing.md)
 - [Local checks](docs/publishing.md#local-checks)
+
+The [MIT license](LICENSE) covers the software and its documentation. See the dataset release notes for information about the roster records and linked portraits.

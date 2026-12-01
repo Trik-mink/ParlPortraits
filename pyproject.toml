@@ -9,6 +9,8 @@ description = "Download versioned parliamentary rosters and portrait archives fo
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
 
 [project.urls]
 Repository = "https://github.com/Trik-mink/ParlPortraits"
